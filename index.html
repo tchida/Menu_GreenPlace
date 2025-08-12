@@ -1,0 +1,43 @@
+```html
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu Green Place</title>
+  <style>
+    body { margin:0; background:#0b0b0b; color:#eaeaea; font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif; }
+    header { position:sticky; top:0; background:rgba(11,11,11,.9); padding:14px; border-bottom:1px solid #1f2937; z-index:10; }
+    h1 { font-size:18px; margin:0; }
+    small { color:#9aa0a6; }
+    .container { max-width:980px; margin:0 auto; padding:14px; }
+    section { background:#111; border:1px solid #1f2937; border-radius:14px; padding:16px; margin-bottom:14px; }
+    h2 { margin:0 0 10px; font-size:18px; color:#fff; }
+    .items { display:grid; grid-template-columns:1fr auto; gap:8px 12px; }
+    .item { border-bottom:1px dashed #263241; padding:6px 0; }
+    .name { font-weight:600; }
+    .price { white-space:nowrap; }
+    footer { color:#9aa0a6; text-align:center; padding:28px 12px; border-top:1px solid #1f2937; margin-top:24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Menu Green Place</h1>
+    <small>Fajã de Coculi, Ribeira Grande — Santo Antão, Cabo Verde · Tel: (+238) 973 83 83 / 996 20 06</small>
+  </header>
+  <main class="container">
+    <!-- Exemplo de secção -->
+    <section>
+      <h2>Entradas</h2>
+      <div class="items">
+        <div class="item name">Polvo</div><div class="item price">1200 CVE</div>
+        <div class="item name">Búzio</div><div class="item price">900 CVE</div>
+        <!-- Continua com todos os itens do menu -->
+      </div>
+    </section>
+    <!-- Repete secções para Peixe, Carnes, Marisco, etc. -->
+  </main>
+  <footer>© Green Place — Horário: 08h–21h • Contacto: (+238) 973 83 83 / 996 20 06</footer>
+</body>
+</html>
+```
